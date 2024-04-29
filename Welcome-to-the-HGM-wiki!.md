@@ -1,4 +1,3 @@
-# Welcome to the HGM wiki!
 This is the Hentai Game Manager wiki page, to help find useful information.
 
 ## Links here:
