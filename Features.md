@@ -4,6 +4,7 @@ Amazing features like:
 - Colorful table
 - Easy to read table, excel like design
 - Hentai game folder updater
+- Works with my ~600 games I added to it without problem
 
 ## Good features:
 - Small and lightweight program
@@ -33,7 +34,6 @@ Amazing features like:
 - [Steam](https://store.steampowered.com/)
 - ~~[Dlsite](https://www.dlsite.com/pro/?locale=en_US) (soon)~~
 - Or you can add games manually and not connect to any site
-
 
 ### F95zone:
 - For version column, "✖" if it's abandoned or a "✔" if the game is completed
