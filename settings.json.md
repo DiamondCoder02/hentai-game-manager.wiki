@@ -28,10 +28,21 @@ Here is a bit of an explanation on what's in the config file:
   - Type: `Array` and inside all `Boolean`
   - default: All settings default set to `true`
     - `site`
-    - `site`
-    - `site`
-    - `site`
-    - `site`
+    - `id`
+    - `name`
+    - `developer`
+    - `playedVersion`
+    - `lastTimePlayed`
+    - `rated`
+    - `newestVersionOnline`
+    - `lastDateTimeUpdated`
+    - `peopleOnlineRating`
+    - `localPlayerProgress`
+    - `gameStillOnPc`
+    - `gameEngine`
+    - `os`
+    - `language`
+    - `localPersonalNotes`
 
 
 ## Structure:
