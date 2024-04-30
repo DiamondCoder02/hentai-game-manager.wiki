@@ -1,4 +1,4 @@
-Here is a rough explanation on what's in the config and what each value is:
+Here is a bit of an explanation on what's in the config file:
 
 ## Values:
 - `appVersion` - The program latest version. This help the program know when update needed
