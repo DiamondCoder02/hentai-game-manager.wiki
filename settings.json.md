@@ -1,3 +1,5 @@
+File is available at: `..\DiamondCoder\nsfwGameManager\settings.json`
+
 Here is a bit of an explanation on what's in the config file:
 
 ## Values:
@@ -11,7 +13,7 @@ Here is a bit of an explanation on what's in the config file:
   - Type: `String`
   - default: `null`
 
-- `othersettings` - array of Boolean values
+- `othersettings` - array of Boolean values. General settings on how the program starts or works.
   - Type: `Array` and inside all `Boolean`
   - default: All settings default set to `false`
   - options: 
@@ -25,6 +27,11 @@ Here is a bit of an explanation on what's in the config file:
 - `shownColumns` - array of Boolean values. This handles what column is show for the program
   - Type: `Array` and inside all `Boolean`
   - default: All settings default set to `true`
+    - `site`
+    - `site`
+    - `site`
+    - `site`
+    - `site`
 
 
 ## Structure:
