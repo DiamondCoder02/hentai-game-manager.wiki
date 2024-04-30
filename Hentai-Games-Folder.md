@@ -1,6 +1,6 @@
 You can add a folder where you store your games, and it will automatically add them to the database
 
-**Sadly it only supports a specific format. for now...**
+# **Sadly it only supports a specific format. for now...**
 
 1. You set a folder where you store your games
 2. You save your games in a specific format inside that folder:
