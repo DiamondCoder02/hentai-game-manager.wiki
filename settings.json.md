@@ -11,6 +11,18 @@ Here is a bit of an explanation on what's in the config file:
   - Type: `String`
   - default: `null`
 
+- `othersettings` - array of Boolean values
+  - Type: `Array` and inside all `Boolean`
+  - note: All settings default set to `false`
+  - options: 
+    - `autoUpdateManager` - Whether auto update the manager program from GitHub with internet connection
+    - `darkMode` - To change colors and contrast and make it darker
+    - `autoFetchNewGameInfos` - At the start of the program it will check every [website](https://github.com/DiamondCoder02/nsfw-game-manager/wiki/Features#website-support) and get the newest possible info to update the database at every start
+    - `autoFetchLocalGameFolder` - Whether to automatically fetch the `folderLocation` [folders](https://github.com/DiamondCoder02/nsfw-game-manager/wiki/Hentai-Games-Folder) and scan for new games
+    - `DiscordRPC` - Discord Rich Presence that shows a bit more details on what you do and how many games you have.
+    - `showConsole` - If you wanna debug or help better error fixing, console can be enabled to show every log. (This cannot be changed within the program. Must be edited in file)
+
+
 ## Structure:
 ```json
 {
