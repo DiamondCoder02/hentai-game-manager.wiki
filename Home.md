@@ -9,3 +9,4 @@ This is the Hentai Game Manager wiki page, to help find useful information.
 ## Advanced info:
 
 - [How does hentai folder checking works?](https://github.com/DiamondCoder02/nsfw-game-manager/wiki/Hentai-Games-Folder)
+- [How to help in development?](https://github.com/DiamondCoder02/nsfw-game-manager/wiki/Development-informations)
