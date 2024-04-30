@@ -1,11 +1,11 @@
-## Next release done:
+## For next release done:
 - [x] ~Rewrite ReadMe~ (Should be fine?)
 - [X] ~Edit the FAQ part about support, those don't work?~
+- [X] ~Steam support ( 0.1.2.0 )~
 
 ## Current focus
 - [ ] Test writing a wiki on GitHub?
-- [ ] Steam support ( 0.1.2.1 ? )
-- [ ] fix bugs / do something with all the ~6 TODOs that is in the source code
+- [ ] fix bugs / do something with all the ~10 TODOs that is in the source code
 
 ## Priority ( less the better )
 This list will probably change often as this is where I keep track of what I'm working on or what's temporarily not working.
