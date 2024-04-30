@@ -13,7 +13,7 @@ Here is a bit of an explanation on what's in the config file:
 
 - `othersettings` - array of Boolean values
   - Type: `Array` and inside all `Boolean`
-  - note: All settings default set to `false`
+  - default: All settings default set to `false`
   - options: 
     - `autoUpdateManager` - Whether auto update the manager program from GitHub with internet connection
     - `darkMode` - To change colors and contrast and make it darker
@@ -21,6 +21,10 @@ Here is a bit of an explanation on what's in the config file:
     - `autoFetchLocalGameFolder` - Whether to automatically fetch the `folderLocation` [folders](https://github.com/DiamondCoder02/nsfw-game-manager/wiki/Hentai-Games-Folder) and scan for new games
     - `DiscordRPC` - Discord Rich Presence that shows a bit more details on what you do and how many games you have.
     - `showConsole` - If you wanna debug or help better error fixing, console can be enabled to show every log. (This cannot be changed within the program. Must be edited in file)
+
+- `shownColumns` - array of Boolean values. This handles what column is show for the program
+  - Type: `Array` and inside all `Boolean`
+  - default: All settings default set to `true`
 
 
 ## Structure:
