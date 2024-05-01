@@ -1,10 +1,10 @@
 ## For next release done:
 - [x] ~Rewrite ReadMe~ (Should be fine?)
-- [X] ~Edit the FAQ part about support, those don't work?~
-- [X] ~Steam support ( 0.1.2.0 )~
+- [X] Edit the FAQ part about support, those don't work?
+- [X] Steam support ( 0.1.2.0 )
+- [x] Test writing a wiki on GitHub?
 
 ## Current focus
-- [ ] Test writing a wiki on GitHub?
 - [ ] fix bugs / do something with all the ~10 TODOs that is in the source code
 
 ## Priority ( less the better )
