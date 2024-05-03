@@ -27,7 +27,7 @@ Amazing features like:
 - What engine the game uses to run the program (Unity, Unreal, HTML...).
 - It can check whether game still downloaded. [More info on this wiki page.](https://github.com/DiamondCoder02/nsfw-game-manager/wiki/Hentai-Games-Folder)
 - Write down how far you finished the game
-- **Personal Notes** if you wish to remember why you never wanna touch that one game.
+- Ability to write **Personal Notes**, if you wish to remember why you never wanna touch that one game.
 
 ## Website support:
 - [F95zone](https://f95zone.to/)
