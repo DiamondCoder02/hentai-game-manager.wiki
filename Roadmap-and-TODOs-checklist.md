@@ -1,5 +1,5 @@
 ### [version number] (tasks)
-## Next release done: [0.1.2.0] (tasks: 15) 
+## Release done => [0.1.2.0] (tasks: 15) 
 - [x] Added a counter for the sites of game and all games counter
 - [x] Change pictures in Credit and FAQ
 - [x] Able to click and copy values from table, but no longer edit them as originally planned.
@@ -22,7 +22,7 @@
   - Only if developer console is enabled. Somehow the console commits unalive
 
 
-## Todo next release [0.1.2.0] (tasks: 4)
+## Todo => [0.1.2.0] (tasks: 4)
 - [ ] Fixed exe saying "This application requires a Java Runtime Environment."
   - https://www.quora.com/Can-the-JVM-be-bundled-with-a-Java-program-so-it-runs-on-a-computer-without-a-JVM-installed
 - [ ] Info when starting
