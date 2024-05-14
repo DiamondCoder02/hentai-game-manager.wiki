@@ -1,31 +1,48 @@
-## For next release done:
-- [x] ~Rewrite ReadMe~ (Should be fine?)
-- [X] Edit the FAQ part about support, those don't work?
-- [X] Steam support ( 0.1.2.0 )
-- [x] Test writing a wiki on GitHub?
+### [version number] (tasks)
+## For next release done: [0.1.2.0] (15) 
+- [x] Added a counter for the sites of game and all games counter
+- [x] Change pictures in Credit and FAQ
+- [x] Able to click and copy values from table, but no longer edit them as originally planned.
+- [x] Experimenting with colors, will probably change next update.
+- [x] Updated images and huge thanks to @NyanekoNNK for the new logo!
+  - Yes, the image is a pun
+- [x] Written comments in the program so future development will be easier hopefully.
+- [x] Fix Discord custom button
+- [x] optimize search ( searchByName: dungeon ) 
+  - Now it won't overflow out of your screen
+- [x] Written wiki on Github
+- [x] Update FAQ in program
+- [x] settings moved to json
+  - You will have to redo it, sorry for that >.<
+- [x] added steam
+- [x] Load steam when start loop thing api 
+- [x] remake files
+  - Asset folder LOL
+- [x] App unable to start if there is space anywhere in the path of the program
+  - Only if developer console is enabled. Somehow the console commits unalive
 
-## Current focus
-- [ ] fix bugs / do something with all the ~10 TODOs that is in the source code
 
-## Priority ( less the better )
-This list will probably change often as this is where I keep track of what I'm working on or what's temporarily not working.
-- [ ] Rewrite language.csv
+## Todos for next release [0.1.2.0] (task: 4)
+- [ ] Fixed exe saying "This application requires a Java Runtime Environment."
+  - https://www.quora.com/Can-the-JVM-be-bundled-with-a-Java-program-so-it-runs-on-a-computer-without-a-JVM-installed
+- [ ] Info when starting
+- [ ] Save slots
+  -https://github.com/DiamondCoder02/nsfw-game-manager/issues/7
+- [ ] Rewrite Wiki again
+
+## TODO list: [0.1.3.0] (task: 4)
+
 - [ ] move database from xml ( MUST NOT BREAK - 0.1.2.1 ? )
-- [ ] optimize search ( searchByName: dungeon )
-- [ ] Write comments
-- [ ] Rewrite FAQ in the program, now that wiki on GitHub is up.
+- [ ] Rewrite language.csv
+- [ ] Cum counter ( ͡° ͜ʖ ͡°)
+- [ ] improve dark mode?
 
-## Later planned
-- [ ] optimize the whole program
-- [ ] improve dark mode
-- [ ] FAQ rewrite
+## TODO list: [0.1.4.0] (task: 2)
+
 - [ ] dlsite.com support
 - [ ] Make it LINUX compatible
-- [ ] ~~If you change the language, you have to restart the program.~~ Fixed by asking user to restart the program...
 
-## To check:
+## TODO random: [???] 
+
 - [ ] Memory & CPU usage higher? ( Need more test )
   - This happened when I run a full database update with API refreshes?
-
-## Stupid ideas from friends
-- [ ] Cum counter
