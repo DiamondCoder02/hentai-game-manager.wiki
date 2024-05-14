@@ -1,5 +1,5 @@
 ### [version number] (tasks)
-## For next release done: [0.1.2.0] (15) 
+## For next release done: [0.1.2.0] (tasks: 15) 
 - [x] Added a counter for the sites of game and all games counter
 - [x] Change pictures in Credit and FAQ
 - [x] Able to click and copy values from table, but no longer edit them as originally planned.
@@ -22,7 +22,7 @@
   - Only if developer console is enabled. Somehow the console commits unalive
 
 
-## Todos for next release [0.1.2.0] (task: 4)
+## Todos for next release [0.1.2.0] (tasks: 4)
 - [ ] Fixed exe saying "This application requires a Java Runtime Environment."
   - https://www.quora.com/Can-the-JVM-be-bundled-with-a-Java-program-so-it-runs-on-a-computer-without-a-JVM-installed
 - [ ] Info when starting
@@ -30,14 +30,14 @@
   -https://github.com/DiamondCoder02/nsfw-game-manager/issues/7
 - [ ] Rewrite Wiki again
 
-## TODO list: [0.1.3.0] (task: 4)
+## TODO list: [0.1.3.0] (tasks: 4)
 
 - [ ] move database from xml ( MUST NOT BREAK - 0.1.2.1 ? )
 - [ ] Rewrite language.csv
 - [ ] Cum counter ( ͡° ͜ʖ ͡°)
 - [ ] improve dark mode?
 
-## TODO list: [0.1.4.0] (task: 2)
+## TODO list: [0.1.4.0] (tasks: 2)
 
 - [ ] dlsite.com support
 - [ ] Make it LINUX compatible
