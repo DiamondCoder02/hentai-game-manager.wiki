@@ -51,8 +51,8 @@ Here is a bit of an explanation on what's in the config file:
   "appLanguage": "english",
   "folderLocation": "null",
   "othersettings": {
-    "autoUpdateManager": true,
-    "darkMode": true,
+    "autoUpdateManager": false,
+    "darkMode": false,
     "autoFetchNewGameInfos": false,
     "autoFetchLocalGameFolder": false,
     "DiscordRPC": false,
