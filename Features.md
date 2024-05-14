@@ -11,8 +11,12 @@ Amazing features like:
 - Search, Sorting and random game chooser function
 - Discord RPC (Default off)
 - A backup system if something mess up
+- You can double click on cell or a row to get the text. (No feedback to the user for now.)
 
 ## Language support:
+
+_Currently in progress_
+
 - Currently: English( +EngwishUwU ), Hungarian
 - Language file can be found [here](https://github.com/DiamondCoder02/nsfw-game-manager/blob/master/doNotTouch/language.csv) for now.
 
