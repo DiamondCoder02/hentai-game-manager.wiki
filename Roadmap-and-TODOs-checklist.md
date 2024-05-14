@@ -30,9 +30,8 @@
   -https://github.com/DiamondCoder02/nsfw-game-manager/issues/7
 - [ ] Rewrite Wiki again
 
-## TODO [0.1.3.0] (tasks: 4)
+## TODO [0.1.3.0] (tasks: 3)
 
-- [ ] move database from xml ( MUST NOT BREAK - 0.1.2.1 ? )
 - [ ] Rewrite language.csv
 - [ ] Cum counter ( ͡° ͜ʖ ͡°)
 - [ ] improve dark mode?
@@ -44,5 +43,6 @@
 
 ## TODO random: [???] 
 
+- [ ] move database from xml ( MUST NOT BREAK )
 - [ ] Memory & CPU usage higher? ( Need more test )
   - This happened when I run a full database update with API refreshes?
