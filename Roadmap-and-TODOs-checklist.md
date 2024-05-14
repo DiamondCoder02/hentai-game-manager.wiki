@@ -1,5 +1,5 @@
 ### [version number] (tasks)
-## Release done => [0.1.2.0] (tasks: 15) 
+## Release => [0.1.2.0] (tasks: 15) 
 - [x] Added a counter for the sites of game and all games counter
 - [x] Change pictures in Credit and FAQ
 - [x] Able to click and copy values from table, but no longer edit them as originally planned.
