@@ -7,6 +7,7 @@ Amazing features like:
 - Works with my ~600 games I added to it without problem
 
 ## Good features:
+- **Multiple databases to save into** for additional sorting
 - Small and lightweight program
 - Search, Sorting and random game chooser function
 - Discord RPC (Default off)
