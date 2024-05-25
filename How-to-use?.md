@@ -68,7 +68,7 @@ All the important configs here
 <img width="219" alt="142_TopBar-Settings_language" src="https://github.com/DiamondCoder02/nsfw-game-manager/assets/53056204/81bc86a9-c66e-4ee2-850d-91ef49d4203d">
 
 - Change Hentai folder location is where you store your games. 
-  - It's horrible and complicated. it will be remade, but it you wanna use this feature check the details [here](https://github.com/DiamondCoder02/nsfw-game-manager/wiki/Hentai-Games-Folder).
+  - It's horrible and complicated. it will be remade, but if you wanna use this feature check the details [here](https://github.com/DiamondCoder02/nsfw-game-manager/wiki/Hentai-Games-Folder).
 - Auto update buttons is already deprecated and not used if you use this from Steam.
   - This originally was to auto get new version of the app from Github if you manually downloaded from there.
 - Dark mode is also kind of self explanatory. Only downside that it's not fully dark mode. The colors will probably change in the future.
