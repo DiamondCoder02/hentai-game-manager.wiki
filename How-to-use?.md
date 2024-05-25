@@ -6,9 +6,11 @@ This should be the starting page of your database
 
 Why? Mostly for examples, but let's get to this. And don't worry, you can delete these safely.
 
-First, check the top. The menu has many options and a nice little counter. The bottom means:
+First, check the top. The menu has many options and a nice little counter.
 
 <img width="349" alt="100_TopBar" src="https://github.com/DiamondCoder02/nsfw-game-manager/assets/53056204/f3c8d455-625d-4227-a4a5-fa474a0a9703">
+
+The counters meaning:
 
 `(Database Number) [Database Name] >> [All games number] ///// [Manually added games counter] // [Added games from F95zone] // [Added games from Steam]`
 
