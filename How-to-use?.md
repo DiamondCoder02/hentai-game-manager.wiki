@@ -81,8 +81,19 @@ All the important configs here
 
 ## Now let's Show Informations
 
+<img width="107" alt="150_TopBar-ShowInfo" src="https://github.com/DiamondCoder02/nsfw-game-manager/assets/53056204/174bd4f3-5b00-4087-afcf-43b5e2ff02fd">
+
+Now, this is where you can enable or remove informations you wanna show in the table. 
+
+WARNING, if you uncheck the player progress column the colors might disappear. This both a bug and not, sorry.
 
 
 ---
 
 # Advanced features
+
+## Enable console
+
+This used for testing or if you wanna know what's wrong sometimes.
+
+Here how to enable: [Debugging](https://github.com/DiamondCoder02/nsfw-game-manager/wiki/Development-informations#debugging)
