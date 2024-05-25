@@ -2,8 +2,11 @@
 
 This is the Hentai Game Manager wiki page, to help find useful information.
 
+
+
 ## Basic info: 
 - [Features](https://github.com/DiamondCoder02/nsfw-game-manager/wiki/Features)
+- [How to Use?](https://github.com/DiamondCoder02/nsfw-game-manager/wiki/How-to-use%3F)
 - [Frequently Asked Questions](https://github.com/DiamondCoder02/nsfw-game-manager/wiki/FAQ)
 - [Todo & Checklist](https://github.com/DiamondCoder02/nsfw-game-manager/wiki/Roadmap-and-TODOs-checklist)
 
