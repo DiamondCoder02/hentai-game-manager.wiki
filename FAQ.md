@@ -23,4 +23,4 @@ You can do both at [this link](https://github.com/DiamondCoder02/nsfw-game-manag
 - Set `showConsole` value from `false` to `true`
 
 ## How can I support the project?
-Currently not available
+Currently not available / Buy it on Steam ^^'
